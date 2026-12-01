@@ -1,6 +1,6 @@
 # WEEKLY REPORT 2026-W49
 
-_Periodo: últimos 7 día(s) hasta 2026-11-30T18:07:02Z_
+_Periodo: últimos 7 día(s) hasta 2026-12-01T09:40:53Z_
 
 ## Trabajo realizado
 
