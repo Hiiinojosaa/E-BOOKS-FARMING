@@ -1,4 +1,4 @@
-# MEETING PACK — 2026-12-01
+# MEETING PACK — 2026-12-02
 
 > Solo lo que requiere decisión de los socios.
 
