@@ -4,3 +4,5 @@
 {"ts": "2026-12-11T06:06:07Z", "type": "RECOVER", "agent": "S1-JEFE", "stale_running": 0, "locks_broken": 0, "books_reverted": 0, "tmp_removed": 0, "agents_offline": 0}
 {"ts": "2026-12-11T08:06:10Z", "type": "RECOVER", "agent": "S1-JEFE", "stale_running": 0, "locks_broken": 0, "books_reverted": 0, "tmp_removed": 0, "agents_offline": 0}
 {"ts": "2026-12-11T10:09:01Z", "type": "RECOVER", "agent": "S1-JEFE", "stale_running": 0, "locks_broken": 0, "books_reverted": 0, "tmp_removed": 0, "agents_offline": 0}
+{"ts": "2026-12-11T10:09:02Z", "type": "SYNC_CONFLICT", "agent": "S1-JEFE", "error": "fatal: unable to access 'https://github.com/Hiiinojosaa/E-BOOKS-FARMING.git/': Could not resolve host: github.com"}
+{"ts": "2026-12-11T12:12:58Z", "type": "RECOVER", "agent": "S1-JEFE", "stale_running": 0, "locks_broken": 0, "books_reverted": 0, "tmp_removed": 0, "agents_offline": 0}
